@@ -1,0 +1,8 @@
+column,Q1,Q3,IQR,lower_bound,upper_bound,outlier_count
+order_quantity_m,861.75,1869.0,1007.25,-649.125,3379.875,565
+worker_count,9.0,14.0,5.0,1.5,21.5,27
+expected_duration_days,3.0,5.0,2.0,0.0,8.0,3
+actual_duration_days,3.0,6.0,3.0,-1.5,10.5,42
+delay_days,0.0,2.0,2.0,-3.0,5.0,36
+downtime_hours,0.69,2.66,1.9700000000000002,-2.265,5.615,1037
+electricity_kwh,140.69,241.8625,101.17250000000001,-11.068750000000023,393.62125000000003,325
